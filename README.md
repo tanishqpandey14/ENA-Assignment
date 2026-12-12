@@ -1,4 +1,4 @@
-# Spotter AI — Weather-Aware Truck Routing
+# Spotter AI - Weather-Aware Truck Routing
 
 Full-stack web application built with **React + Vite + Tailwind CSS + MapLibre GL JS** and **Django + Django REST Framework** that evaluates commercial trucking corridors against real-time hourly weather forecasts and cargo load weight rules.
 
